@@ -2,6 +2,9 @@
 
 **AI-Powered Facilities Operations & Business Review Automation Platform**
 
+- **Live Web App (Vercel):** https://facilityiq-plum.vercel.app/
+- **Live API Docs (Render):** https://facilityiq-7sm7.onrender.com/docs
+
 FacilityIQ consolidates fragmented commercial real estate (CRE) operational data—maintenance records, tenant complaints, vendor logs, utility readings, and engineering inspection PDFs—into a single deterministic analytics engine, an evidence-backed tool-calling Operations Assistant, an automated escalation queue, and a human-in-the-loop Monthly/Quarterly Business Review (MBR/QBR) generator exporting executive **PPTX** and **PDF** reports.
 
 Built for Integrated Facilities Management (IFM) portfolios with a strict architectural boundary: **all financial, SLA, variance, and trend KPIs are computed deterministically in Python/Pandas**, while the assistant orchestrates database and retrieval tools rather than fabricating numerical answers.
