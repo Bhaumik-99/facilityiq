@@ -15,6 +15,6 @@ services:
       - key: DATABASE_URL
         value: sqlite:///./facilityiq.db
       - key: CORS_ORIGINS
-        value: http://localhost:5173
+        value: https://facilityiq-plum.vercel.app,http://localhost:5173
       - key: OPENAI_API_KEY
-        sync: false
+        value: ""
